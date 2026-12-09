@@ -1,0 +1,11 @@
+Measure,Value
+Electronics sample size,354.0
+Other category sample size,646.0
+Electronics mean,143442.32118644068
+Other category mean,137183.99063467493
+Difference in means,6258.330551765743
+T-statistic,0.8179346047273087
+Degrees of freedom,697.7617083937314
+P-value,0.41367374762183484
+95% CI lower,-8764.16146916162
+95% CI upper,21280.822572693105
